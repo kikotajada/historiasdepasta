@@ -123,6 +123,7 @@ main{display:block}
 .ep-card .thumb{border-bottom:var(--line) solid var(--ink)}
 .ep-card .ep-body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
 .ep-card .ep-body p{margin:0}
+.ep-meta{margin:0;font-size:.7rem}
 .ep-card .ep-body .link{margin-top:auto;padding-top:6px}
 a.ep-card:hover{transform:translateY(-2px);box-shadow:0 8px 0 var(--ink)}
 a.ep-card{transition:transform .1s,box-shadow .1s}

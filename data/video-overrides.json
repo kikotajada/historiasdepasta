@@ -1,0 +1,11 @@
+{
+  "_doc": "Hand-curated extras the weekly refresh never overwrites. Keys are YouTube video ids. Fields: title (shown instead of the YouTube title), desc (long videos only), img (local cover path relative to public/), hide (true = never show).",
+  "-NW-n7c5R6Q": {"img": "img/videos/eliges-ser-rico.webp", "desc": "Parecer rico y serlo son dos caminos muy distintos. A los 45, la diferencia son 300.000 €."},
+  "PxxyLa9iH34": {"title": "Dos hermanos, mismo sueldo", "img": "img/videos/dos-hermanos.webp", "desc": "Dani y Lucía cobran exactamente lo mismo durante 15 años. A los 40, él tiene más de 200.000 € y ella unos 43.000 €. No es el sueldo: son tres decisiones y ocho años de retraso."},
+  "oP5TCxsPdRM": {"img": "img/videos/de-0-a-100000.webp", "desc": "Dani empieza de cero con una nómina normal y llega a 100.000 € en unos nueve años. Nivel a nivel, sin trucos y sin el «de 0 a 100k en un año»."},
+  "xKW0rXrPyaQ": {"title": "Pides 200.000 € de hipoteca y devuelves 400.000 €", "img": "img/shorts/hipoteca.webp"},
+  "_wWMVYX8dQs": {"title": "Este es Dani: le regaló 61.836 € a su banco", "img": "img/shorts/dani-comisiones.webp"},
+  "-JuGoaZvalI": {"img": "img/shorts/regla-72.webp"},
+  "NapHOCsXh_4": {"title": "Tu cuenta paga un 2 %. ¿Estás ganando dinero?", "img": "img/shorts/rentabilidad-real.webp"},
+  "EL7wd-yWz58": {"title": "¿100.000 € hoy o 1 millón en 20 años?", "img": "img/shorts/valor-del-dinero.webp"}
+}

@@ -28,9 +28,12 @@ Nothing pending. The contact email (kikotajada@gmail.com) appears in `aviso-lega
 
 ## Adding a video or Short
 
-1. Export the thumbnail at 1280 px wide as WebP into `img/videos/` (Short covers: 540 px wide into `img/shorts/`). For example: `convert original.png -resize 1280x -quality 80 img/videos/eliges-ser-rico.webp`.
-2. Copy an existing card in `videos/index.html` and change the image, title, description and link.
-3. On the home page, move the new video into the big "Último vídeo" card.
+You don't, by hand. The video lists on the home page and on `videos/` are generated from `data/videos.json` by `scripts/build_videos.py`, and a weekly scheduled task refreshes that file from YouTube (via vidIQ), rebuilds and pushes to `main`.
+
+- `data/videos.json`: what is on YouTube (`long` and `shorts`, each with id, title, published, duration). Rewritten by the weekly refresh.
+- `data/video-overrides.json`: hand-curated extras the refresh never touches: a nicer `title`, a `desc` for long videos, a local cover `img`, or `hide: true`.
+- The script only writes between the `<!-- videos:long -->`, `<!-- videos:shorts -->`, `<!-- home:feature -->`, `<!-- home:long -->` and `<!-- home:shorts -->` markers. Don't remove them.
+- Run `python3 scripts/build_videos.py` after editing either JSON file (`--check` only reports). Thumbnails come from YouTube (`i.ytimg.com`) unless an override sets `img`; untitled uploads ("9 October 2026") and duplicate titles are skipped.
 
 ## Paid kits and download pages
 
